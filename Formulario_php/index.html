@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <form action="formulario.php" method="post">
+        <div class="contenedor">
+        <div><h1>Agenda de Contactos</h1></div>
+
+        <section><h2>Nombre completo</h2>
+            <input type="text" name="nombre" id="nombre" placeholder="Ingrese su nombre completo">
+        </section>
+
+        <section><h2>Teléfono
+        </h2>
+        <input type="text" name="telefono" id="telefono" placeholder="Ingrese su número de teléfono">
+        </section>
+
+
+        <section><h2>Correo electronico
+            </h2>
+            <input type="email" name="correo" id="correo" placeholder="Ingrese su correo electrónico">
+        </section>
+
+        <section><h2>Dirección</h2>
+            <input type="text" name="direccion" id="direccion" placeholder="Ingrese su dirección">
+        </section>
+
+        <section><h2>Notas u Observaciones</h2>
+            <textarea name="notas" id="notas" cols="30" rows="10" placeholder="Ingrese notas u observaciones"></textarea>
+        </section>
+
+        <section class="boton">
+            <button type="submit"> Guardar contacto</button>
+        </section>
+    </div>
+    </form>
+
+</body>
+</html>
